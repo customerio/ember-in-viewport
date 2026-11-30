@@ -14,8 +14,7 @@
     "start": "ember serve",
     "test": "npm-run-all lint:* test:*",
     "test:ember": "ember test",
-    "contributors": "npx contributor-faces -e \"(*-bot|*\\[bot\\]|*-tomster|homu|bors)\"",
-    "release": "release-it"
+    "contributors": "npx contributor-faces -e \"(*-bot|*\\[bot\\]|*-tomster|homu|bors)\""
   },
   "repository": "https://github.com/dockyard/ember-in-viewport",
   "engines": {
@@ -66,14 +65,11 @@
     "eslint-plugin-node": "^11.1.0",
     "eslint-plugin-prettier": "^4.0.0",
     "eslint-plugin-qunit": "^6.2.0",
-    "lerna-changelog": "^1.0.1",
     "loader.js": "^4.7.0",
     "npm-run-all": "^4.1.5",
     "prettier": "^2.4.1",
     "qunit": "^2.17.2",
     "qunit-dom": "^2.0.0",
-    "release-it": "^13.6.6",
-    "release-it-lerna-changelog": "^2.3.0",
     "webpack": "^5.58.2"
   },
   "keywords": [
@@ -100,9 +96,6 @@
     "find-yarn-workspace-root": "^2.0.0",
     "clean-css-promise": {
       "clean-css": "^4.1.11"
-    },
-    "release-it": {
-      "semver": "^7.5.2"
     },
     "sane": "^5.0.1"
   }
