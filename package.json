@@ -97,6 +97,7 @@
     "clean-css-promise": {
       "clean-css": "^4.1.11"
     },
-    "sane": "^5.0.1"
+    "sane": "^5.0.1",
+    "markdown-it": "^14.3.1"
   }
 }
