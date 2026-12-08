@@ -11,6 +11,8 @@ module.exports = async function () {
         npm: {
           devDependencies: {
             'ember-source': '~3.16.10',
+            // ember-qunit 6 needs ember-source >= 3.28
+            'ember-qunit': '^5.1.5',
           },
         },
       },
@@ -19,6 +21,8 @@ module.exports = async function () {
         npm: {
           devDependencies: {
             'ember-source': '~3.20.5',
+            // ember-qunit 6 needs ember-source >= 3.28
+            'ember-qunit': '^5.1.5',
           },
         },
       },
@@ -27,6 +31,8 @@ module.exports = async function () {
         npm: {
           devDependencies: {
             'ember-source': '~3.24.3',
+            // ember-qunit 6 needs ember-source >= 3.28
+            'ember-qunit': '^5.1.5',
           },
         },
       },
